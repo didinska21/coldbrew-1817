@@ -1,7 +1,7 @@
 """Cold brew concentrate formula in one short recipe.
 
-125 g of breadcrumb-coarse coffee to 1000 g of cold filtered water
-is a 1:8 concentrate; diluted 1:1 it lands at a balanced 1:16 in
+150 g of breadcrumb-coarse coffee to 1000 g of cold filtered water
+is a 1:6.7 concentrate; diluted 1:1 it lands at a full 1:13.3 in
 the cup. Sixteen hours in the fridge extracts sweetness without
 the woody bitterness of a longer steep, filtering without squeezing
 keeps bitter fines out, and 1 g of salt quietly suppresses the
@@ -11,9 +11,9 @@ bitterness that remains.
 import os
 
 LINE = (
-    "125g breadcrumb-coarse coffee + 1000g cold filtered water; "
-    "steep 16h fridge, filter without squeezing, dilute 1:1 cold "
-    "water. Secret: 1g salt in the jar cancels bitterness."
+    "Stir 150g breadcrumb-coarse coffee + 1000g cold filtered "
+    "water in a jar; steep 16h in fridge, filter—never squeeze—"
+    "dilute 1:1 cold water. Secret: 1g salt cancels bitterness."
 )
 
 
